@@ -12,4 +12,6 @@ Cách dùng:
 - `lab/`: chép nội dung thư mục này vào `D:\aidd-s06` (hoặc thư mục khác, đường ngắn, không dấu cách), rồi làm theo `lab-guide.md`. Chặng 1 dựng hai repo bằng `node starter/setup-repo.js`.
 - `in-class/`: chép ra một thư mục riêng (ví dụ `D:\aidd-s06-inclass`), vào `starter`, chạy `node setup-repo.js` để dựng repo `device-api`, rồi làm theo `in-class-assignment.md`. Tự kiểm bằng `python check.py` (ở thư mục chứa `check.py`).
 
+Bài nộp trong `in-class/starter/device-api` gồm cả `AGENTS.md` và mã agent để lại. Sau khi clone bài nộp từ GitHub, chạy `node in-class/starter/restore-device-api-git.js` tại gốc repo trước khi chạy `python in-class/check.py`. Lệnh này dựng lại `.git` của `device-api` với đúng hai commit của Nam và giữ nguyên các tệp chưa commit; GitHub không lưu thư mục `.git` lồng trong repo.
+
 Gói không có tài liệu giảng viên, bài mẫu hay bộ đo ẩn. Cần Node 22, Git, Python 3.10 trở lên (chỉ cho bài trên lớp) và Antigravity IDE.
